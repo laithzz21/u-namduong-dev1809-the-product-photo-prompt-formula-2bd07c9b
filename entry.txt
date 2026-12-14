@@ -1,0 +1,3 @@
+PRODUCT PHOTO PROMPT FORMULA
+[Product: exact item, material, colour, finish, label text] on [background: seamless colour/surface, props], [lighting: softbox/window, direction, shadows], [angle: 3/4, eye-level, hero], [lens: 85mm, f/8, sharp focus], [style: minimalist e-commerce, true colour, ultra-detailed], square 1:1. Negative: no hands, blur, distortion, extra logos, clutter, watermark.
+Example: Matte black ceramic mug, glossy glaze, white 'BREW' text, on seamless warm-grey studio backdrop with oak coaster, soft left window light, gentle shadow, 3/4 eye-level hero angle, 85mm f/8, minimalist e-commerce, true colour, ultra-detailed, square 1:1. Negative: no hands, steam, blur, distortion, clutter, watermark.
